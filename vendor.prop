@@ -192,3 +192,10 @@ vendor.usb.use_gadget_hal=0
 
 # Zygote
 zygote.critical_window.minute=10
+
+# LMKD (cgroup v2 + PSI strategy)
+ro.lmk.use_new_strategy=true
+
+# Dialog blur stability
+ro.custom.blur.enable=false
+persist.sysui.disableBlur=true

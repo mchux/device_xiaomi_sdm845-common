@@ -17,6 +17,8 @@
 <resources>
     <!-- Ambient settings -->
     <string name="doze_summary">Advanced Ambient Display Preferences</string>
+    <string name="doze_settings_help_title">Help</string>
+    <string name="doze_settings_help_text">These features use sensor events to trigger ambient display when the screen is off. Enabling them may increase battery usage.</string>
 
     <!-- Thermal profiles -->
     <string name="thermal_title">Thermal profiles</string>
